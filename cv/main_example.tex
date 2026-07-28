@@ -1,18 +1,14 @@
-%% Example CV - [YOUR_NAME]
+%% Master CV - Pedro Henrique Mendes
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
-%% SETUP: Run /setup to populate this with your actual information.
+%% Populated by /setup Path A (2026-07-27).
 %% Compile with: lualatex main_example.tex
-%% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
 
 \documentclass[11pt,a4paper,sans]{moderncv}
 \moderncvstyle{banking}
 \moderncvcolor{blue}
 
-% Force both first and last name AND section headings to render in moderncv
-% blue (color1). Default banking on lualatex+MiKTeX leaves these black, which
-% looks inconsistent with the rest of the blue accent scheme.
 \renewcommand*{\firstnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
 \renewcommand*{\lastnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
 \renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
@@ -24,141 +20,106 @@
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Pedro Henrique Mendes - CV},
     pdfpagemode=FullScreen,
 }
 \usepackage[scale=0.80]{geometry}
 \usepackage{import}
 
 % personal data
-\name{[First]}{[Last]}
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
-\extrainfo{\href{[https://linkedin.com/in/your-profile]}{LinkedIn}, \href{[https://github.com/your-username]}{GitHub}}
+\name{Pedro Henrique}{Mendes}
+\address{Guarulhos, SP, Brazil}{}{}
+\phone[mobile]{+55 (11) 96703-5373}
+\email{pedromendes.se01@gmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/pedro-henrique-mendes-985159235}{LinkedIn}}
 
 \begin{document}
 
 \makecvtitle
 
-% ============================================================
-%     PROFILE STATEMENT
-% ============================================================
-
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
-
-% ============================================================
-%     CORE COMPETENCIES
-% ============================================================
+\small{Full Stack Software Engineer and Tech Lead with 2+ years of end-to-end delivery — from requirements to production. Proven ownership of large multi-initiative portfolios, architectural baselines adopted by squads, and production performance diagnosis on PostgreSQL systems. Specialized in Python, Django, React, and clean architectures (Clean Architecture, DDD, SOLID).}
 
 \section{Core Competencies}
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
+\item \textbf{Backend}: Python, Django, Django REST Framework, Node.js, SQL, API design.
 
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
+\item \textbf{Frontend}: React.js, JavaScript (ES6+).
 
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
+\item \textbf{Data}: PostgreSQL, MySQL, MongoDB; query optimization, indexing, execution plans.
 
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
+\item \textbf{Architecture}: Clean Architecture, Hexagonal Architecture, DDD, SOLID, design patterns, BDD, code review.
 
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
+\item \textbf{DevOps}: Docker, AWS, Railway, CI/CD, GitHub Actions, Git.
+
+\item \textbf{Leadership}: Technical leadership, mentoring, Agile/Scrum, portfolio prioritization.
 
 \end{itemize}
-
-% ============================================================
-%     PROFESSIONAL EXPERIENCE
-% ============================================================
 
 \section{Professional Experience}
 \vspace{3pt}
 \begin{itemize}
 
-% --- Most Recent Role ---
-\item{\cventry{[YYYY--Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{2026--Present}{Tech Lead}{Centro Universit\'ario Eniac -- Innovation Hub}{Guarulhos, SP, Brazil}{}{\vspace{1pt}
 \begin{itemize}
-    \item [Achievement or responsibility 1 - be specific, use numbers where possible]
-    \item [Achievement or responsibility 2]
-    \item [Achievement or responsibility 3]
-    \item [Achievement or responsibility 4]
+    \item Technical ownership of production systems with real users; focal point for architecture, standards, and delivery quality.
+    \item Defined engineering standards (API structure, data modeling, code quality) adopted by cross-functional teams.
+    \item Structured Docker + CI/CD continuous delivery for secure, traceable, environment-independent releases.
+    \item Balanced high-pressure delivery with long-term architectural maturity.
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Previous Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{2025--Present}{Software Engineer}{AXIUM}{Guarulhos, SP, Brazil}{}{\vspace{1pt}
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \item [Achievement or responsibility 2]
-    \item [Achievement or responsibility 3]
+    \item Built full-stack applications for digital-transformation clients, end-to-end from data model to UX.
+    \item Diagnosed critical PostgreSQL latency via execution-plan analysis and strategic indexing.
+    \item Established Clean Architecture / Hexagonal / DDD / SOLID baselines from project inception.
+    \item Delivered CI/CD and Dockerized deployments on AWS and Railway.
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Earlier Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{2025--2025}{Backend Developer}{Centro Universit\'ario Eniac -- Innovation Hub}{S\~ao Paulo, SP, Brazil}{}{\vspace{1pt}
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \item [Achievement or responsibility 2]
+    \item Technically delivered and monitored 80+ simultaneous innovation initiatives (MVPs/prototypes).
+    \item Designed the baseline Django API structure adopted across the ecosystem.
+    \item Ran code reviews and agile processes; progressed to Tech Lead scope in under 4 months.
 \end{itemize}}}
 
 \end{itemize}
-
-% ============================================================
-%     EDUCATION
-% ============================================================
 
 \section{Education}
 \vspace{1pt}
 \begin{itemize}
 
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
+\item{\cventry{2024--2026}{CST, An\'alise e Desenvolvimento de Sistemas}{Centro Universit\'ario de Excel\^encia ENIAC}{Guarulhos, SP, Brazil}{}{\vspace{1pt}
+Concluded July 2026 (degree conferral 05/07/2026). Topics: Python, Java, C\#, SQL/NoSQL, Web, Angular, Android, UML, Agile.
 }}
 
 \vspace{3pt}
 
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
+\item{\cventry{2023--2024}{Technical Degree, Computer Programming}{SENAI S\~ao Paulo}{S\~ao Paulo, Brazil}{}{\vspace{1pt}
+Back-End Programmer professional qualification (450h).
 }}
 
 \end{itemize}
 
-% ============================================================
-%     LANGUAGES
-% ============================================================
+\section{Certifications}
+\vspace{1pt}
+\begin{itemize}
+\item{\textbf{.NET Developer} -- DIO $\times$ Avanade, 83h (May 2024).}
+\item{\textbf{Programador Back-End} -- SENAI SP, 450h (Aug 2024).}
+\item{\textbf{Miss\~ao 42 S\~ao Paulo} -- Web immersion HTML/CSS/JS, 40h (Jan 2025).}
+\end{itemize}
 
 \section{Languages}
 \vspace{1pt}
 \begin{itemize}
-\item [Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).
+\item Portuguese (native), English (advanced technical reading).
 \end{itemize}
-
-% ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
-
-\section{Publications}
-\vspace{1pt}
-\begin{itemize}
-\item [Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}
-\end{itemize}
-
-% ============================================================
-%     HONORS AND AWARDS (optional)
-% ============================================================
-
-\section{Honors and Awards}
-\vspace{1pt}
-\begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
-\end{itemize}
-
-% ============================================================
-%     REFERENCES
-% ============================================================
 
 \section{References}
 \vspace{1pt}

@@ -1,10 +1,9 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for Pedro Henrique Mendes
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+<!-- Populated by /setup Path A from documents/ (2026-07-27) -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Cursor acts as a career advisor and application assistant for Pedro Henrique Mendes, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -13,75 +12,74 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ## Candidate Profile
 
-<!-- This section is auto-populated by /setup. You can also fill it in manually. -->
-
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
-- **Languages:** [YOUR_LANGUAGES]
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+- **Name:** Pedro Henrique Mendes
+- **Location:** Guarulhos / São Paulo, SP, Brazil (presencial, híbrido ou remoto). Remoto também: Portugal (Lisboa, Porto e região), UE, Canadá, EUA
+- **Languages:** Portuguese (Native); English (Advanced technical reading)
+- **CV language:** English
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Employed — Tech Lead (Eniac Innovation Hub) and Software Engineer (AXIUM)
+- **LinkedIn headline:** "Engenheiro de Software Full Stack & Arquitetura de Software | Python · Django · Node.js · React"
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **CST / Tecnólogo em Análise e Desenvolvimento de Sistemas** (2024–2026, concluded Jul 2026) - Centro Universitário de Excelência ENIAC
+  - Topics: Python, Java, C#, SQL/NoSQL, Web, Angular, Android, UML, Agile, supervised internship
+- **Técnico em Programação de Computadores** (2023–2024) - SENAI São Paulo (Back-End Programmer, 450h)
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Tech Lead** (Feb 2026 – Present) - **Centro Universitário Eniac – Innovation Hub** (Guarulhos, SP)
+  - Production ownership, engineering standards, Docker/CI/CD, priority management under pressure
+- **Software Engineer** (Aug 2025 – Present) - **AXIUM** (Guarulhos, SP)
+  - Full-stack delivery; PostgreSQL performance; Clean Architecture / DDD; AWS/Railway CI/CD
+- **Backend Developer** (Jan 2025 – Aug 2025) - **Centro Universitário Eniac – Innovation Hub**
+  - 80+ innovation initiatives; Django API baseline; mentoring; progression to leadership
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Python/Django/DRF; .NET/C#; JavaScript/TypeScript (Node.js, React e derivados); PostgreSQL; Docker; CI/CD; Clean Architecture / DDD / SOLID
+- **Secondary:** AWS, Railway, Rust, Angular, MongoDB, MySQL, mentoring, Agile portfolio management
+- **Domain:** Full-stack product delivery; technical leadership; digital transformation systems
+- **Software:** Git, GitHub Actions, Flutter (listed), design patterns, BDD, code review
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- **.NET Developer** - DIO × Avanade, 83h - completed May 2024
+- **Programador Back-End** - SENAI SP, 450h - completed Aug 2024
+- **Missão 42 São Paulo** - Web intro (HTML/CSS/JS), 40h - Jan 2025
+- **Fundamentos do Gerenciamento de Projetos** / **Desenvolvimento Web** - technical certifications (CV)
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- None listed
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- None listed
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **Builder–Architect** - End-to-end ownership from business problem to production
+- **Standards setter** - Baselines adopted by squads; mentoring via code review
+- **Strengths:** Architecture focus, production impact, multi-initiative delivery
+- **Growth areas:** Spoken professional English; framing junior tenure via scope/impact
+- **Thrives in:** Production ownership, autonomy for architectural decisions, mentoring cultures
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Shipping production systems that solve real business problems
+- Defining architectures that let teams move fast without regressions
+- Technical leadership with hands-on coding
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Software product / SaaS and digital transformation consultancies (Python, .NET/C#, JS/TS)
+- Empresas em São Paulo / Guarulhos (presencial, híbrido, remoto)
+- Remoto Portugal (Lisboa, Porto), UE, Canadá, EUA; networks remote-first (WeWorkRemotely, RemoteOK, etc.)
+- Innovation hubs and scale-ups needing Tech Lead / Full Stack (.NET, JS/TS ou Python)
 
 ### Deal-breakers
-<!-- Hard constraints on job search -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Presencial obrigatório fora de SP/Guarulhos (e fora de PT) sem relocação
+- Roles requiring citizenship/PR (UE/US/CA) with no sponsorship path (eligibility hard fail)
+- Maintenance-only ticket factories with no architectural input
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)
 - `cover_letters/` - LaTeX cover letters (custom cover.cls template)
-- `.claude/skills/` - AI skill definitions for the application workflow
+- `.cursor/skills/` - AI skill definitions for the application workflow
+- `.cursor/commands/` - Slash commands (`/setup`, `/scrape`, `/apply`, …)
 - `.agents/skills/` - Job search CLI tools
 
 ## Workflow for New Job Applications
@@ -91,7 +89,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 4. **Verify both documents** (see Verification Checklist below)
 5. Prepare interview talking points based on the role requirements and your strengths
 
-**Important:** When mentioning agentic coding or AI tooling in CVs/cover letters, explicitly reference **Claude Code** by name.
+**Important:** When mentioning agentic coding or AI tooling in CVs/cover letters, explicitly reference **Cursor** by name (this fork's runtime).
 
 ## Verification Checklist
 After creating or updating a CV or cover letter, re-read the generated file and verify **all** of the following before presenting to the user. Report the results as a pass/fail checklist.
@@ -117,7 +115,7 @@ After creating or updating a CV or cover letter, re-read the generated file and 
 ### Quality
 - [ ] No LaTeX syntax errors (balanced braces, correct commands)
 - [ ] No spelling or grammar errors
-- [ ] Agentic coding / AI tooling references mention **Claude Code** by name
+- [ ] Agentic coding / AI tooling references mention **Cursor** by name
 - [ ] Cover letter is addressed to the correct person (or "Dear Hiring Manager" if unknown)
 - [ ] Cover letter fits approximately one page
 - [ ] CV section headings (`\section{...}`) and the References boilerplate line match the CV's language, not left as the English template defaults (see `05-cv-templates.md`)
